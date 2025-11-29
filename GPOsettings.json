@@ -1,0 +1,55 @@
+{
+    "keybindings": {
+        "start_stop": "F1",
+        "change_area": "F2",
+        "exit": "F3"
+    },
+    "area_box": {
+        "x1": 691,
+        "y1": 291,
+        "x2": 827,
+        "y2": 513
+    },
+    "bite_timeout": 30.0,
+    "end_fish_timeout": 0.0,
+    "rod_key": "1",
+    "not_rod_key": "2",
+    "fruit_key": "3",
+    "kp": 0.05,
+    "kd": 1.0,
+    "blue_tolerance": 0,
+    "white_tolerance": 0,
+    "gray_tolerance": 0,
+    "auto_buy_bait": true,
+    "loops_per_purchase": 10,
+    "water_point": [
+        535,
+        226
+    ],
+    "yes_point": [
+        564,
+        698
+    ],
+    "no_point": [
+        806,
+        694
+    ],
+    "number_point": [
+        687,
+        697
+    ],
+    "auto_store_fruit": true,
+    "store_fruit_point": [
+        357,
+        56
+    ],
+    "auto_select_bait": false,
+    "bait_point": [
+        684,
+        566
+    ],
+    "water_point_2": [
+        535,
+        226
+    ]
+}
